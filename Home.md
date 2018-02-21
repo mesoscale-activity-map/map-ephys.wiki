@@ -2,7 +2,7 @@ Welcome to the map-ephys wiki!
 
 The instructions for setting up can be found [here](https://tutorials.datajoint.io/). Also, the following document can help to install the necessary dependencies for each operating system (S2and3.pdf).
 
-S2and3.pdf
+[Installation](S2and3.pdf)
 
 The server for the lab is mesoscale-activity.datajoint.io
 
